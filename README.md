@@ -1,4 +1,4 @@
-# HotSwap: Flagsmith as the control plane for LLM model choice
+[agent-chemistry_experiment_500users_20261129-174436.xlsx](https://github.com/user-attachments/files/35572892/agent-chemistry_experiment_500users_20261129-174436.xlsx)# HotSwap: Flagsmith as the control plane for LLM model choice
 
 > **Don't redeploy to change a model. Flip a flag, and let real measurements pick the flag.**
 
@@ -17,3 +17,6 @@ Modern AI products don't answer everything with one model. An **orchestrator** r
 <img width="1470" height="956" alt="image" src="https://github.com/user-attachments/assets/9746d9b3-a945-416f-b49a-722fcd903b23" />
 
 HotSwap moves model choice out of code and into Flagsmith.
+
+The Real User dataset used for experiment:
+[agent-chemistry_experiment_500users_20261129-174436.xlsx](https://github.com/user-attachments/files/35572902/agent-chemistry_experiment_500users_20261129-174436.xlsx)
