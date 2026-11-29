@@ -1,4 +1,4 @@
-[agent-chemistry_experiment_500users_20261129-174436.xlsx](https://github.com/user-attachments/files/35572892/agent-chemistry_experiment_500users_20261129-174436.xlsx)# HotSwap: Flagsmith as the control plane for LLM model choice
+# HotSwap: Flagsmith as the control plane for LLM model choice
 
 > **Don't redeploy to change a model. Flip a flag, and let real measurements pick the flag.**
 
